@@ -1,0 +1,13 @@
+[project]
+name = "poc-eval-agent"
+version = "0.1.0"
+description = "Simple agent for Bedrock AgentCore Evaluation PoC"
+requires-python = ">=3.10"
+
+dependencies = [
+    "strands-agents",
+    "strands-agents-bedrock",
+    "bedrock-agentcore",
+    "aws-opentelemetry-distro",
+    "opentelemetry-exporter-otlp-proto-http",
+]

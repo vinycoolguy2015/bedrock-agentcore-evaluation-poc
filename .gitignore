@@ -1,0 +1,30 @@
+# AgentCore CLI generated project
+PoCEvalAgent/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node (AgentCore CLI)
+node_modules/
+
+# AWS credentials / secrets
+.aws/
+*.pem
+*.key
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp

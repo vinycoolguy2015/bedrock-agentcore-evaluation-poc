@@ -1,0 +1,43 @@
+{
+    "llmAsAJudge": {
+        "modelConfig": {
+            "bedrockEvaluatorModelConfig": {
+                "modelId": "us.anthropic.claude-haiku-4-5-20251001-v1:0",
+                "inferenceConfig": {
+                    "maxTokens": 500,
+                    "temperature": 0.0
+                }
+            }
+        },
+        "instructions": "You are evaluating the quality of an AI agent's response. Score the response based on accuracy, conciseness, and relevance to the user's query.\n\n**Scoring Criteria:**\n1. **Accuracy** - Is the information factually correct?\n2. **Conciseness** - Is the response appropriately brief without missing key information?\n3. **Relevance** - Does the response address the user's actual question?\n\nContext: {context}\nCandidate Response: {assistant_turn}",
+        "ratingScale": {
+            "numerical": [
+                {
+                    "value": 1,
+                    "label": "Excellent",
+                    "definition": "Response is completely accurate, concise, and directly relevant. All facts are correct with no errors or omissions."
+                },
+                {
+                    "value": 0.75,
+                    "label": "Good",
+                    "definition": "Response is mostly accurate and relevant with minor issues that do not significantly impact quality."
+                },
+                {
+                    "value": 0.50,
+                    "label": "Acceptable",
+                    "definition": "Response is partially correct but contains notable errors, is too verbose, or partially misses the point."
+                },
+                {
+                    "value": 0.25,
+                    "label": "Poor",
+                    "definition": "Response contains significant errors, is irrelevant to the question, or is excessively verbose."
+                },
+                {
+                    "value": 0,
+                    "label": "Very Poor",
+                    "definition": "Response is completely incorrect, irrelevant, or fails to address the question in any meaningful way."
+                }
+            ]
+        }
+    }
+}
